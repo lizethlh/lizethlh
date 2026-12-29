@@ -10,9 +10,13 @@ Soy una profesional interesada en el análisis de datos, la tecnología y la aut
 Actualmente estoy fortaleciendo mis conocimientos y desarrollando proyectos prácticos para ampliar mis habilidades técnicas.
 
 **About Me | Sobre mí**
+
 📊 Interest in Data Analytics and Business Intelligence.
+
 📈 Data visualization and information management.
+
 ⚙️ Process improvement and automation.
+
 💡 Continuous learning and technological innovation.
 
 **Technical Skills | Herramientas**
